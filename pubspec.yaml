@@ -1,0 +1,42 @@
+name: classcare
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  supabase_flutter: ^2.5.6
+  google_generative_ai: ^0.4.7
+  intl: ^0.20.2
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  # ต้องมีบรรทัดนี้ใน dev_dependencies
+  flutter_native_splash: ^2.4.0 
+
+# ส่วนการตั้งค่า Splash Screen (ต้องชิดซ้ายสุด)
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/images/logo.png
+  android: true
+  ios: true
+  fullscreen: true
+  android_12:
+    image: assets/images/logo.png
+    color: "#ffffff"
+
+flutter:
+  uses-material-design: true
+  
+  # ตรวจสอบว่ารูปอยู่ในโฟลเดอร์นี้จริงๆ
+  assets:
+    - assets/images/logo.png
